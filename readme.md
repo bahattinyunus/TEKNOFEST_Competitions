@@ -191,3 +191,7 @@ Bu repository, kolektif bilincin ürünüdür. Eksik bir şey mi gördün? Daha 
 > **"Mükemmellik, eklenecek bir şey kalmadığında değil, çıkarılacak bir şey kalmadığında elde edilir."**
 > — *Bahattin Yunus Çetin*
 
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
