@@ -196,6 +196,7 @@ Bu repository, kolektif bilincin ürünüdür. Eksik bir şey mi gördün? Daha 
 > **"Mükemmellik, eklenecek bir şey kalmadığında değil, çıkarılacak bir şey kalmadığında elde edilir."**
 > — *Bahattin Yunus Çetin*
 
+</div>
 
 <p align="center">
   <img src="https://img.shields.io/badge/TEKNOFEST-2026-0B3D91?style=for-the-badge&logoColor=white" alt="TEKNOFEST 2026" />
