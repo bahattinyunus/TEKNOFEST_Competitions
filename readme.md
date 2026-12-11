@@ -206,12 +206,12 @@ Bu repository, kolektif bilincin ürünüdür. Eksik bir şey mi gördün? Daha 
 
 <p align="center">
   <strong>İnovasyon · Mühendislik · Geleceğin Teknolojileri</strong><br/>
-  <sub>Designed &amp; engineered by <strong>Arat Dynamics</strong></sub><br/>
+  <sub>Designed &amp; engineered by <a href="https://github.com/ARAT-DYNAMICS"><strong>Arat Dynamics</strong></a></sub><br/>
   <sub>Bahattin Yunus ÇETİN</sub>
 </p>
 
 <p align="center">
   <a href="https://www.teknofest.org/">TEKNOFEST</a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/bahattinyunus">Arat Dynamics</a>
+  <a href="https://github.com/ARAT-DYNAMICS">Arat Dynamics</a>
 </p>
