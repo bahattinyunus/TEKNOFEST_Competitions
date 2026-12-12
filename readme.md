@@ -1,3 +1,7 @@
+<!-- TEKNOFEST-REPOSITORY-NAME:START -->
+> **Canonical repository:** `teknofest-yarisma-arenasi`
+<!-- TEKNOFEST-REPOSITORY-NAME:END -->
+
 <p align="center">
   <a href="https://www.teknofest.org/">
     <img src="https://img.shields.io/badge/TEKNOFEST_PROJECT-ARAT_DYNAMICS-0B3D91?style=for-the-badge" alt="TEKNOFEST Project by Arat Dynamics" />
@@ -10,7 +14,7 @@
 
 # 🚀 KÜRESEL TEKNOLOJİ LİDERLİĞİNİN YENİ MERKEZİ
 
-[![Status](https://img.shields.io/badge/DURUM-AKTİF-success?style=for-the-badge&logo=github)](https://github.com/bahattinyunus/TEKNOFEST_Competitions)
+[![Status](https://img.shields.io/badge/DURUM-AKTİF-success?style=for-the-badge&logo=github)](https://github.com/bahattinyunus/teknofest-yarisma-arenasi)
 [![License](https://img.shields.io/badge/LİSANS-MIT-blue?style=for-the-badge)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/KATKI-AÇIK-orange?style=for-the-badge&logo=git)](CONTRIBUTING.md)
 [![Teknofest](https://img.shields.io/badge/VİZYON-MİLLİ_TEKNOLOJİ_HAMLESİ-red?style=for-the-badge&logo=turkey)](https://www.teknofest.org/)
@@ -177,7 +181,7 @@ Bu repository, kolektif bilincin ürünüdür. Eksik bir şey mi gördün? Daha 
 
 ---
 
-[![Star History Chart](https://api.star-history.com/svg?repos=bahattinyunus/TEKNOFEST_Competitions&type=Date)](https://star-history.com/#bahattinyunus/TEKNOFEST_Competitions&Date)
+[![Star History Chart](https://api.star-history.com/svg?repos=bahattinyunus/teknofest-yarisma-arenasi&type=Date)](https://star-history.com/#bahattinyunus/teknofest-yarisma-arenasi&Date)
 
 </div>
 ---
